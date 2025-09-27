@@ -1,0 +1,14 @@
+feature,importance
+chest_pain_type,0.0
+fasting_blood_sugar,0.0
+rest_ecg,0.0
+slope,0.0
+vessels_colored_by_flourosopy,0.0
+thalassemia,0.0
+resting_blood_pressure,0.3033046653607815
+cholesterol,0.44778487175907483
+oldpeak,1.0559326992097606
+age,1.1251006611175665
+max_heart_rate,1.1446639178698406
+exercise_induced_angina,1.5286364997226018
+sex,1.827506901433396

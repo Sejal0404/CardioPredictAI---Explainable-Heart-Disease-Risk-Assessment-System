@@ -1,0 +1,6 @@
+Model,Accuracy,Sensitivity,Specificity,Precision,F1-Score,ROC AUC,PR AUC,Brier Score
+Logistic Regression,0.805,0.867,0.740,0.778,0.820,0.867,0.859,0.148
+Decision Tree,0.985,0.971,1.000,1.000,0.986,0.986,0.993,0.015
+Random Forest,1.000,1.000,1.000,1.000,1.000,1.000,1.000,0.014
+XGBoost,0.976,0.971,0.980,0.981,0.976,0.997,0.997,0.021
+Voting Classifier,0.976,0.971,0.980,0.981,0.976,0.998,0.998,0.039
